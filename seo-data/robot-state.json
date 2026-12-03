@@ -1,11 +1,11 @@
 {
-  "seedIndex": 17,
-  "totalRuns": 47,
-  "lastRunAt": "2026-12-02T11:49:51.188Z",
+  "seedIndex": 18,
+  "totalRuns": 48,
+  "lastRunAt": "2026-12-03T15:53:39.843Z",
   "lastError": null,
-  "lastSeed": "invoice template spreadsheet",
-  "keywordCount": 275,
-  "newKeywordsThisRun": 0,
+  "lastSeed": "personal finance calculator",
+  "keywordCount": 276,
+  "newKeywordsThisRun": 1,
   "suggestionCount": 10,
   "sitemapUrlCount": 129
 }
