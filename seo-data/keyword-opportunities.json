@@ -1,6 +1,6 @@
 {
   "site": "https://globaltoolsnow.com",
-  "updatedAt": "2026-12-04T21:29:30.798Z",
+  "updatedAt": "2026-12-05T21:17:59.553Z",
   "keywords": [
     {
       "keyword": "business budget template",
@@ -1829,24 +1829,24 @@
     {
       "keyword": "percentage calculator",
       "firstSeenAt": "2026-11-04T19:46:47.323Z",
-      "lastSeenAt": "2026-11-04T19:46:47.323Z",
-      "occurrences": 2,
+      "lastSeenAt": "2026-12-05T21:17:59.553Z",
+      "occurrences": 4,
       "source": "seed",
       "topic": "percentage calculator"
     },
     {
       "keyword": "percentage calculator between two numbers",
       "firstSeenAt": "2026-11-04T19:46:47.323Z",
-      "lastSeenAt": "2026-11-04T19:46:47.323Z",
-      "occurrences": 1,
+      "lastSeenAt": "2026-12-05T21:17:59.553Z",
+      "occurrences": 2,
       "source": "google-autocomplete",
       "topic": "percentage calculator"
     },
     {
       "keyword": "percentage calculator difference",
       "firstSeenAt": "2026-11-04T19:46:47.323Z",
-      "lastSeenAt": "2026-11-04T19:46:47.323Z",
-      "occurrences": 1,
+      "lastSeenAt": "2026-12-05T21:17:59.553Z",
+      "occurrences": 2,
       "source": "google-autocomplete",
       "topic": "percentage calculator"
     },
@@ -1861,7 +1861,23 @@
     {
       "keyword": "percentage calculator formula",
       "firstSeenAt": "2026-11-04T19:46:47.323Z",
-      "lastSeenAt": "2026-11-04T19:46:47.323Z",
+      "lastSeenAt": "2026-12-05T21:17:59.553Z",
+      "occurrences": 2,
+      "source": "google-autocomplete",
+      "topic": "percentage calculator"
+    },
+    {
+      "keyword": "percentage calculator game",
+      "firstSeenAt": "2026-12-05T21:17:59.553Z",
+      "lastSeenAt": "2026-12-05T21:17:59.553Z",
+      "occurrences": 1,
+      "source": "google-autocomplete",
+      "topic": "percentage calculator"
+    },
+    {
+      "keyword": "percentage calculator grade",
+      "firstSeenAt": "2026-12-05T21:17:59.553Z",
+      "lastSeenAt": "2026-12-05T21:17:59.553Z",
       "occurrences": 1,
       "source": "google-autocomplete",
       "topic": "percentage calculator"
@@ -1877,15 +1893,23 @@
     {
       "keyword": "percentage calculator increase",
       "firstSeenAt": "2026-11-04T19:46:47.323Z",
-      "lastSeenAt": "2026-11-04T19:46:47.323Z",
-      "occurrences": 1,
+      "lastSeenAt": "2026-12-05T21:17:59.553Z",
+      "occurrences": 2,
       "source": "google-autocomplete",
       "topic": "percentage calculator"
     },
     {
       "keyword": "percentage calculator money",
       "firstSeenAt": "2026-11-04T19:46:47.323Z",
-      "lastSeenAt": "2026-11-04T19:46:47.323Z",
+      "lastSeenAt": "2026-12-05T21:17:59.553Z",
+      "occurrences": 2,
+      "source": "google-autocomplete",
+      "topic": "percentage calculator"
+    },
+    {
+      "keyword": "percentage calculator of marks",
+      "firstSeenAt": "2026-12-05T21:17:59.553Z",
+      "lastSeenAt": "2026-12-05T21:17:59.553Z",
       "occurrences": 1,
       "source": "google-autocomplete",
       "topic": "percentage calculator"
@@ -1901,8 +1925,8 @@
     {
       "keyword": "percentage calculator online",
       "firstSeenAt": "2026-11-04T19:46:47.323Z",
-      "lastSeenAt": "2026-11-04T19:46:47.323Z",
-      "occurrences": 1,
+      "lastSeenAt": "2026-12-05T21:17:59.553Z",
+      "occurrences": 2,
       "source": "google-autocomplete",
       "topic": "percentage calculator"
     },
