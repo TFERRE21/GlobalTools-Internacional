@@ -1,11 +1,11 @@
 {
-  "seedIndex": 24,
-  "totalRuns": 54,
-  "lastRunAt": "2026-12-10T04:11:12.653Z",
+  "seedIndex": 25,
+  "totalRuns": 55,
+  "lastRunAt": "2026-12-11T06:37:32.034Z",
   "lastError": null,
-  "lastSeed": "unir arquivos PDF",
+  "lastSeed": "contador de palavras online",
   "keywordCount": 282,
-  "newKeywordsThisRun": 1,
-  "suggestionCount": 10,
+  "newKeywordsThisRun": 0,
+  "suggestionCount": 8,
   "sitemapUrlCount": 129
 }
