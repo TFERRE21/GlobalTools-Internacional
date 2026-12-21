@@ -1,11 +1,11 @@
 {
-  "seedIndex": 5,
-  "totalRuns": 65,
-  "lastRunAt": "2026-12-20T17:47:43.987Z",
+  "seedIndex": 6,
+  "totalRuns": 66,
+  "lastRunAt": "2026-12-21T21:40:59.953Z",
   "lastError": null,
-  "lastSeed": "compress PDF online",
-  "keywordCount": 289,
-  "newKeywordsThisRun": 1,
+  "lastSeed": "merge PDF files",
+  "keywordCount": 291,
+  "newKeywordsThisRun": 2,
   "suggestionCount": 10,
   "sitemapUrlCount": 129
 }
