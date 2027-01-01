@@ -1,11 +1,11 @@
 {
-  "seedIndex": 16,
-  "totalRuns": 76,
-  "lastRunAt": "2026-12-31T20:33:10.590Z",
+  "seedIndex": 17,
+  "totalRuns": 77,
+  "lastRunAt": "2027-01-01T20:52:42.552Z",
   "lastError": null,
-  "lastSeed": "business budget template",
+  "lastSeed": "invoice template spreadsheet",
   "keywordCount": 294,
-  "newKeywordsThisRun": 1,
+  "newKeywordsThisRun": 0,
   "suggestionCount": 10,
   "sitemapUrlCount": 129
 }
